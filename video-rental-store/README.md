@@ -3,9 +3,20 @@
   <p>A full-stack web application designed to manage a video inventory system. Easily track available stock, handle rentals, process returns, and maintain an audit log of all system activity.</p>
 
   <h3>
-    <a href="https://video-rental-store-frontend-1lhdaqekn-aryan75-engs-projects.vercel.app/" target="_blank">View Live Demo On Vercel 🚀</a>
+    <a href="https://video-rental-store-frontend-1lhdaqekn-aryan75-engs-projects.vercel.app/" target="_blank">Frontend Live Demo (Vercel) 🚀</a>
+    <br><br>
+    <a href="https://video-rental-store-backend-production.up.railway.app/api/videos" target="_blank">Backend Live API (Railway) 🚂</a>
   </h3>
 </div>
+
+---
+
+## 🔗 Live URLs & Environment References
+
+* **Frontend:** `https://video-rental-store-frontend-1lhdaqekn-aryan75-engs-projects.vercel.app/`
+* **Backend API Base:** `https://video-rental-store-backend-production.up.railway.app` 
+
+*(Note: When developing or connecting alternative frontends such as React/Vite, set your `.env` target explicitly: `VITE_API_URL=https://video-rental-store-backend-production.up.railway.app`)*
 
 ---
 
