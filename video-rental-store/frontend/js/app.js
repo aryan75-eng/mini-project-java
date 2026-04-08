@@ -1,4 +1,9 @@
-const API_BASE_URL = 'http://localhost:8080/api';
+// Change this to your deployed Railway backend URL once it is running
+const PROD_API_URL = 'https://YOUR_BACKEND_URL.railway.app/api'; 
+
+const API_BASE_URL = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' 
+    ? 'http://localhost:8080/api' 
+    : PROD_API_URL;
 
 // Fetch and display all videos
 async function loadInventory() {
