@@ -1,0 +1,9 @@
+com\videostore\controller\AuditController.class
+com\videostore\controller\VideoController.class
+com\videostore\VideoRentalApplication.class
+com\videostore\model\Audit.class
+com\videostore\repository\VideoRepository.class
+com\videostore\model\Video.class
+com\videostore\service\AuditService.class
+com\videostore\repository\AuditRepository.class
+com\videostore\service\VideoService.class
